@@ -1,0 +1,15 @@
+system:
+  name: AgriMind-Cloud
+  log_level: INFO
+
+cloud:
+  model:
+    name: "agrimind-large-v1"
+    device: "cuda"
+    batch_size: 8
+  rag:
+    enabled: true
+    top_k: 5
+    vector_db: "chromadb"
+  decision:
+    auto_execute: false

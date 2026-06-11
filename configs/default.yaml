@@ -1,0 +1,47 @@
+system:
+  name: AgriMind
+  version: "0.1.0"
+  log_level: INFO
+
+sensors:
+  sampling_interval: 300  # seconds
+  vision_sensor:
+    enabled: true
+    camera_ids: [0, 1]
+  soil_sensor:
+    enabled: true
+    channels: 8
+  environment_sensor:
+    enabled: true
+
+actuators:
+  irrigation:
+    zones: ["A", "B", "C"]
+  drone:
+    enabled: true
+    max_payload: 5.0
+  ventilation:
+    zones: ["A", "B", "C"]
+
+edge:
+  fusion:
+    enabled: true
+  preprocessing:
+    denoise: true
+    normalize: true
+
+cloud:
+  model:
+    name: "agrimind-large-v1"
+    endpoint: "http://localhost:8000"
+  rag:
+    enabled: true
+    top_k: 5
+
+human:
+  dashboard:
+    port: 8080
+  alerts:
+    sms_enabled: false
+    email_enabled: true
+    app_enabled: true

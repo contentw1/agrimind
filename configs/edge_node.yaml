@@ -1,0 +1,16 @@
+system:
+  name: AgriMind-Edge
+  log_level: DEBUG
+
+sensors:
+  sampling_interval: 60  # Faster sampling on edge
+
+edge:
+  fusion:
+    enabled: true
+  preprocessing:
+    denoise: true
+    normalize: true
+  server:
+    host: "0.0.0.0"
+    port: 5000
