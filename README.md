@@ -305,7 +305,7 @@ pytest tests/
 - 👤 **作者**: contentw
 - 🏫 **院校**: Chengdu Neusoft University
 - 📚 **专业**: Artificial Intelligence
-- 🌐 **个人主页**: [https://www.nsu.edu.cn/](https://www.nsu.edu.cn/)
+- 📧 **邮箱**: contentw85@gmail.com
 - 📍 **位置**: Chengdu Neusoft University
 - 📂 **项目主页**: [https://github.com/contentw1/agrimind](https://github.com/contentw1/agrimind)
 - 🐛 **问题反馈**: [Issues](https://github.com/contentw1/agrimind/issues)
